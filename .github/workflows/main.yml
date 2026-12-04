@@ -8,8 +8,20 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Descargar codigo
+      - name: Descargar repositorio
         uses: actions/checkout@v4
+
+      - name: Descomprimir proyecto ZIP
+        run: |
+          if [ -f "apexscooters-neoforge-1.21.1-v4.zip" ]; then
+            ZIP_FILE="apexscooters-neoforge-1.21.1-v4.zip"
+          else
+            ZIP_FILE=$(find . -maxdepth 2 -name "*.zip" | sort -V | tail -n 1)
+          fi
+          echo "Descomprimiendo: $ZIP_FILE"
+          rm -rf build_src
+          mkdir -p build_src
+          unzip -o "$ZIP_FILE" -d build_src
 
       - name: Configurar Java 21
         uses: actions/setup-java@v4
@@ -23,13 +35,11 @@ jobs:
           gradle-version: '8.10.2'
 
       - name: Compilar .jar
-        run: |
-          DIR=$(dirname "$(find . -name build.gradle -print -quit)")
-          cd "$DIR"
-          gradle build
+        working-directory: build_src
+        run: gradle build
 
       - name: Subir .jar compilado
         uses: actions/upload-artifact@v4
         with:
           name: apexscooters-jar
-          path: "**/build/libs/*.jar"
+          path: build_src/build/libs/*.jar
