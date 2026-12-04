@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BHB",
+    "DSD",
+    "NMN"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:breeze_rod"
+    },
+    "H": {
+      "item": "minecraft:heavy_core"
+    },
+    "D": {
+      "item": "apexscooters:dual_motor_2400w"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "N": {
+      "item": "minecraft:netherite_block"
+    },
+    "M": {
+      "item": "apexscooters:sine_controller"
+    }
+  },
+  "result": {
+    "id": "apexscooters:hyper_core_6000w",
+    "count": 1
+  }
+}

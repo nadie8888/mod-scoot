@@ -1,0 +1,27 @@
+=========================================================
+APEX SCOOTERS v1.1.0 - MOD DE PATINETES NEOFORGE 1.21.1
+=========================================================
+
+CONTROLES, MODOS DE CONDUCCION Y HUD:
+- Clic derecho en el suelo con el patinete: lo despliega.
+- Clic derecho sobre el patinete: subirte (vas DE PIE con animaciones).
+- Tecla M (configurable en Controles): cambiar modo ECO / DRIVE / RACE.
+    * ECO:   58% velocidad | 62% aceleracion | 55% par (suave y controlado).
+    * DRIVE: 84% velocidad | 86% aceleracion | 88% par (equilibrado).
+    * RACE: 100% velocidad | 110% aceleracion | 116% par (potencia total y caballito agresivo).
+- HUD en pantalla (abajo a la derecha):
+    * Muestra el modo activo, velocidad real en km/h y barra de velocidad.
+    * Muestra el angulo del caballito en grados, la zona verde de PUNTO DULCE,
+      la linea blanca de equilibrio exacto y alerta roja FRENA (S)! antes de volcar.
+- Shift + W: EMPEZAR CABALLITO.
+    * W en el aire: levanta mas el morro.
+    * S en el aire: freno trasero para bajar el morro y evitar volcar.
+- Como bajarte del patinete: frena hasta casi parar, suelta W y pulsa Shift solo.
+- Recoger al inventario: bajado del patinete, Shift + Clic derecho sobre el.
+
+COMO COMPILAR EL .JAR EN GITHUB SIN INSTALAR NADA:
+1. Crea un repositorio nuevo en GitHub (o borra/reemplaza los archivos del anterior).
+2. Descomprime este ZIP y sube el CONTENIDO DE DENTRO directamente a la raiz
+   (deben verse build.gradle, gradle.properties, settings.gradle, src y .github).
+3. Entra en la pestana "Actions", espera al tic verde y descarga "apexscooters-jar"
+   en Artifacts. Dentro estara apexscooters-1.1.0.jar listo para /mods.

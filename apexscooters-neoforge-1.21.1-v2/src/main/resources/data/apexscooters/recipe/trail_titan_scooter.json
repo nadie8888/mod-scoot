@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "HLH",
+    "CBD",
+    "WKW"
+  ],
+  "key": {
+    "H": {
+      "item": "apexscooters:hydraulic_suspension"
+    },
+    "L": {
+      "item": "minecraft:sea_lantern"
+    },
+    "C": {
+      "item": "apexscooters:sine_controller"
+    },
+    "B": {
+      "item": "apexscooters:battery_72v"
+    },
+    "D": {
+      "item": "apexscooters:dual_motor_2400w"
+    },
+    "W": {
+      "item": "apexscooters:offroad_wheel"
+    },
+    "K": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "apexscooters:trail_titan_scooter",
+    "count": 1
+  }
+}

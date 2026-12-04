@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NNN",
+    "MBM",
+    "OCO"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "M": {
+      "item": "apexscooters:motor_800w"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "O": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "C": {
+      "item": "apexscooters:sine_controller"
+    }
+  },
+  "result": {
+    "id": "apexscooters:dual_motor_2400w",
+    "count": 1
+  }
+}
