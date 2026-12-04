@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "apexscooters:item/dual_motor_2400w"
+  }
+}

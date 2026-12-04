@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SLS",
+    "CBM",
+    "WFW"
+  ],
+  "key": {
+    "S": {
+      "item": "apexscooters:spring_suspension"
+    },
+    "L": {
+      "item": "minecraft:copper_bulb"
+    },
+    "C": {
+      "item": "apexscooters:sine_controller"
+    },
+    "B": {
+      "item": "apexscooters:battery_52v"
+    },
+    "M": {
+      "item": "apexscooters:motor_800w"
+    },
+    "W": {
+      "item": "apexscooters:urban_wheel"
+    },
+    "F": {
+      "item": "apexscooters:aluminum_frame"
+    }
+  },
+  "result": {
+    "id": "apexscooters:street_pro_scooter",
+    "count": 1
+  }
+}

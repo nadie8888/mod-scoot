@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ILI",
+    "CBD",
+    "WSW"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:lightning_rod"
+    },
+    "L": {
+      "item": "minecraft:tinted_glass"
+    },
+    "C": {
+      "item": "apexscooters:sine_controller"
+    },
+    "B": {
+      "item": "apexscooters:battery_72v"
+    },
+    "D": {
+      "item": "apexscooters:dual_motor_2400w"
+    },
+    "W": {
+      "item": "apexscooters:offroad_wheel"
+    },
+    "S": {
+      "item": "minecraft:netherite_block"
+    }
+  },
+  "result": {
+    "id": "apexscooters:drift_phantom_scooter",
+    "count": 1
+  }
+}

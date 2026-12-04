@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ILI",
+    "FBM",
+    "W W"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_bars"
+    },
+    "L": {
+      "item": "minecraft:redstone_lamp"
+    },
+    "F": {
+      "item": "apexscooters:aluminum_frame"
+    },
+    "B": {
+      "item": "apexscooters:battery_36v"
+    },
+    "M": {
+      "item": "apexscooters:motor_350w"
+    },
+    "W": {
+      "item": "apexscooters:urban_wheel"
+    }
+  },
+  "result": {
+    "id": "apexscooters:urban_lite_scooter",
+    "count": 1
+  }
+}

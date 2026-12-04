@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BGB",
+    "NDN",
+    "BGB"
+  ],
+  "key": {
+    "B": {
+      "item": "apexscooters:battery_52v"
+    },
+    "G": {
+      "item": "minecraft:glowstone"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "D": {
+      "item": "minecraft:diamond_block"
+    }
+  },
+  "result": {
+    "id": "apexscooters:battery_72v",
+    "count": 1
+  }
+}

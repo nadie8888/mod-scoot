@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "HCH",
+    "BKB",
+    "WMW"
+  ],
+  "key": {
+    "H": {
+      "item": "apexscooters:hydraulic_suspension"
+    },
+    "C": {
+      "item": "apexscooters:sine_controller"
+    },
+    "B": {
+      "item": "apexscooters:battery_72v"
+    },
+    "K": {
+      "item": "apexscooters:hyper_core_6000w"
+    },
+    "W": {
+      "item": "apexscooters:offroad_wheel"
+    },
+    "M": {
+      "item": "minecraft:netherite_block"
+    }
+  },
+  "result": {
+    "id": "apexscooters:hyper_apex_scooter",
+    "count": 1
+  }
+}

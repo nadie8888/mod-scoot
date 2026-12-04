@@ -1,0 +1,21 @@
+=========================================================
+APEX SCOOTERS v1.1.1 - MOD DE PATINETES NEOFORGE 1.21.1
+=========================================================
+
+CORRECCIONES EN v1.1.1:
+- Arreglado el movimiento del patinete: ahora las fisicas corren en el cliente
+  del piloto (isControlledByLocalInstance) sin quedarse congelado por
+  ServerboundMoveVehiclePacket, sincronizando caballito y giro al servidor.
+- Arreglado el desmontaje: soltar W y pulsar Shift solo te baja siempre al
+  instante (tanto parado como en marcha), mientras que Shift+W sigue haciendo
+  caballito sin desmontarte.
+
+CONTROLES:
+- Clic derecho en el suelo con el patinete: lo despliega.
+- Clic derecho sobre el patinete: subirte (vas DE PIE con animaciones).
+- W / S: acelerar y freno trasero.
+- A / D: girar manillar, ruedas y camara.
+- Shift + W: EMPEZAR CABALLITO.
+- Shift solo (sin W): BAJARTE del patinete en cualquier momento.
+- Tecla M: cambiar modo ECO / DRIVE / RACE.
+- Bajado del patinete, Shift + Clic derecho sobre el: recogerlo al inventario.

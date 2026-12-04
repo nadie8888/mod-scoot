@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SBS",
+    "BWB",
+    "SBS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:slime_ball"
+    },
+    "B": {
+      "item": "minecraft:blackstone"
+    },
+    "W": {
+      "item": "apexscooters:urban_wheel"
+    }
+  },
+  "result": {
+    "id": "apexscooters:offroad_wheel",
+    "count": 1
+  }
+}
